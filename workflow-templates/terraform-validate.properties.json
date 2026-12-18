@@ -1,0 +1,12 @@
+{
+  "name": "Terraform Validate",
+  "description": "Format and validate Terraform without configuring a remote backend or deploying.",
+  "iconName": "octicon shield-check",
+  "categories": [
+    "Terraform",
+    "continuous-integration"
+  ],
+  "filePatterns": [
+    "\\.tf$"
+  ]
+}
